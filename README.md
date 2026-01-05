@@ -44,7 +44,7 @@ See full installation commands in the blog.
 ## 📥 Clone Repository
 
 ```
-git clone https://github.com/<your-username>/blue-green-deployment
+git clone https://github.com/sanukam101/blue-green-deployment
 cd blue-green-deployment
 ```
 
@@ -102,3 +102,4 @@ README.md
 ```
 
 
+# BLUE-GREEN-DEPLOYMENT
